@@ -281,8 +281,8 @@ current `{{...}}` binding diagnostics belong to the shared server.
 
 ## Ecosystem Fit
 
-The pinned compatibility baseline is Core 3.1.0, Router 0.2.0, Vite plugin
-2.0.1, and language-core/kpa-check 0.2.2 and language-server 0.2.1.
+The pinned compatibility baseline is Core 3.1.0, Router 0.2.1, Vite plugin
+2.0.1, language-core and language-server 0.2.2, and kpa-check 0.2.3.
 `npm run test:ecosystem` checks a production build and CLI diagnostics; Core,
 Router, and the plugin are development-only dependencies, not extension runtime dependencies.
 

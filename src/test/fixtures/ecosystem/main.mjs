@@ -1,4 +1,4 @@
-import { Core } from '@koppajs/koppajs-core';
+import { Core, whenComponentTreeReady } from '@koppajs/koppajs-core';
 import { KoppajsRouter } from '@koppajs/koppajs-router';
 import counterPage from './counter-page.kpa';
 
@@ -12,6 +12,7 @@ if (!outlet) {
 
 const router = new KoppajsRouter({
   outlet,
+  presentation: { waitUntilReady: whenComponentTreeReady },
   basePath: import.meta.env.BASE_URL,
   routes: [
     {
