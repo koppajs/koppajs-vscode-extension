@@ -10,7 +10,7 @@ Dependency updates preserve the extension's editor contract and verify the publi
 
 ## Description
 
-The extension consumes published language packages rather than sibling checkouts. Language-core 0.2.2 and kpa-check 0.2.2 emit English messages and retain the default-slot and Prop assignment fixes from 0.2.1. The latest server is 0.2.1; its `^0.2.1` range resolves to the exact Core 0.2.2 selected in the release lockfile. Check requires Core `^0.2.2`. Core, Router, and the Vite plugin are development-only compatibility dependencies; they must not become extension runtime requirements.
+The extension consumes published language packages rather than sibling checkouts. Language-core 0.2.2 and kpa-check 0.2.3 emit English messages and retain the default-slot and Prop assignment fixes from 0.2.1. Language-server 0.2.2 and kpa-check both require language-core `^0.2.2`. Core, Router, and the Vite plugin are development-only compatibility dependencies; they must not become extension runtime requirements.
 
 ## Inputs
 
@@ -30,7 +30,7 @@ The extension consumes published language packages rather than sibling checkouts
    and CLI must resolve the same language-core 0.2.2 instance; the legacy English
    adapter remains an idempotent fallback, not a replacement for current upstream
    English messages.
-2. Run the ecosystem fixture through the Vite plugin with Core and Router imports.
+2. Run the ecosystem fixture through the Vite plugin with Core and Router imports, including the starter’s `presentation.waitUntilReady` adapter.
 3. Check the same fixture using the published kpa-check CLI.
 4. Apply the guarded client 11.0.0/minimatch 11.0.3 API migration during postinstall: replace only the two removed `makeRe()` boolean checks with empty parsed-alternative checks. Verify both original source hashes before any write; reject unknown sources or versions and allow repeat application.
 5. Run dependency security regressions and real client/tooling consumer contracts before accepting version-scoped major overrides.

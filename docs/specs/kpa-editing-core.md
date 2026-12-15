@@ -164,7 +164,7 @@ the upstream CLI outside this repository retains that package's language.
 
 ## Current Runtime Interpolation Compatibility
 
-With language-core 0.2.1 and language-server 0.2.1, current `{{...}}` interpolations use the explicit
+With language-core 0.2.2 and language-server 0.2.2, current `{{...}}` interpolations use the explicit
 returned controller contract (`state`, `methods`, `props`, and `events`).
 The shared language server owns binding diagnostics, completion, hover, definition,
 references, and rename for these expressions. Local single-brace adapters must

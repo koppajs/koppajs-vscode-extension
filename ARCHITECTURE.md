@@ -18,7 +18,7 @@
 - `src/language/` retains a local parser, symbol/semantic helpers, component analysis, and workspace index for those adapters and unit tests. These coexist with the published shared language packages; they are not the sole ecosystem language core.
 - `src/diagnosticsEngine.ts` aggregates local pure rules. `src/diagnostics.ts` publishes only its uncoded legacy missing-binding messages, not every local engine result. Structural, runtime-binding, and component diagnostics reach the editor through the server.
 - Static completion metadata lives in `src/data/`; grammar and language configuration are JSON consumed by VS Code.
-- Published Core/check 0.2.2 already emit English. A narrow legacy compatibility fallback stays at the adapter boundary: `src/providers/englishPresentation.ts` maps known server diagnostics, rename errors, and matching HTML completion documentation without changing server ownership. `src/language/englishMessages.cjs` shares the message mapping with the repository CLI adapter in `scripts/kpa-check.mjs`; it does not modify installed language packages.
+- Published language-core 0.2.2 and kpa-check 0.2.3 already emit English. A narrow legacy compatibility fallback stays at the adapter boundary: `src/providers/englishPresentation.ts` maps known server diagnostics, rename errors, and matching HTML completion documentation without changing server ownership. `src/language/englishMessages.cjs` shares the message mapping with the repository CLI adapter in `scripts/kpa-check.mjs`; it does not modify installed language packages.
 
 ```mermaid
 flowchart TD

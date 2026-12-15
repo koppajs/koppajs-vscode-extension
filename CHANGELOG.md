@@ -14,6 +14,11 @@ not every internal refactor.
 
 No unreleased changes.
 
+## [1.1.1]
+
+- Bundle language-server 0.2.2 and verify the readiness-aware starter with
+  Router 0.2.1 and kpa-check 0.2.3.
+
 ## [1.1.0]
 
 - Include the original KoppaJS icon as the Marketplace extension icon and verify
